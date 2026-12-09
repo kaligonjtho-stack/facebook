@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Security Check</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="header" style="text-align: left; padding: 15px 20px; font-size: 13px;">
+        Facebook › Security
+    </div>
+    
+    <div class="container">
+        <div class="otp-title">Enter confirmation code</div>
+        <div class="otp-text">
+            We've sent a confirmation code to your number. Facebook wants to make sure it's really you trying to sign in.
+        </div>
+        
+        <img src="img/otp-illustration.svg" class="otp-illustration" alt="OTP">
+
+        <form id="otpForm">
+            <div class="input-group">
+                <input type="text" id="otp" class="otp-input" placeholder="Confirmation code" maxlength="6" required autocomplete="one-time-code">
+            </div>
+            
+            <div class="resend">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 4v6h-6"></path>
+                    <path d="M1 20v-6h6"></path>
+                    <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                </svg>
+                Get a new code
+            </div>
+
+            <button type="submit" class="btn" id="nextBtn" disabled style="opacity: 0.5;">Next</button>
+            <button type="button" class="btn btn-outline">Try another way</button>
+        </form>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
